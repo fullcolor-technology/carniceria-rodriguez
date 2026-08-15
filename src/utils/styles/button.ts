@@ -1,0 +1,3 @@
+export const primaryButton = "bg-[#E52329] rounded-lg px-5 py-2.5 text-xs lg:text-sm font-medium font-display uppercase tracking-wider text-white transition-all duration-300 hover:bg-[#CF1C22] hover:-translate-y-0.5 cursor-pointer"
+
+export const secondaryButton = "rounded-lg border-2 border-white/75 text-[#EDE9DD] px-5 py-2.5 text-xs lg:text-sm font-medium font-display uppercase tracking-wider hover:bg-white/10 transition-all duration-300 hover:-translate-y-0.5 cursor-pointer"
