@@ -3,7 +3,7 @@ import { HiClock, HiOutlineLocationMarker, HiOutlineMail, HiOutlinePhone } from 
 
 export const SITE = {
     name: "Carnicería Rodríguez",
-    url: "https://carniceriarodriguez.com.mx",
+    url: "https://carniceriarodriguez.com",
     locale: "es_MX",
     title: "Carnicería Rodríguez | Carne de res y cerdo en Tonalá, Jalisco",
     description:
@@ -11,7 +11,9 @@ export const SITE = {
     shortDescription:
         "65 años de tradición en el Mercado Municipal de Tonalá. Carne de res y cerdo fresca, cortada al momento. Haz tu pedido por WhatsApp.",
     // Tarjeta de vista previa (WhatsApp, Facebook, X): 1200x630, la proporción 1.91:1 que esperan.
-    ogImage: "/og-image.webp",
+    // JPG y no WebP: WhatsApp no renderiza vistas previas en WebP.
+    ogImage: "/og-image.jpg",
+    ogImageType: "image/jpeg",
     ogImageWidth: 1200,
     ogImageHeight: 630,
     ogImageAlt: "Local de Carnicería Rodríguez en el Mercado Municipal de Tonalá, con carne fresca colgada y vitrinas refrigeradas",

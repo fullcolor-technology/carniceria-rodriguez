@@ -64,6 +64,7 @@ export const metadata: Metadata = {
     images: [
       {
         url: SITE.ogImage,
+        type: SITE.ogImageType,
         width: SITE.ogImageWidth,
         height: SITE.ogImageHeight,
         alt: SITE.ogImageAlt,

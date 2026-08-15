@@ -5,8 +5,8 @@ export const Logo = () => {
         <Image
             src="/logo.webp"
             alt="Logo Carnicería Rodríguez"
-            width={1080}
-            height={1080}
+            width={320}
+            height={320}
             className="w-full h-auto"
             priority
         />
