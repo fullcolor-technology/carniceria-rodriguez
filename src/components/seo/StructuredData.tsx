@@ -55,7 +55,7 @@ const localBusiness = {
       "Carne molida y carne para guisar",
     ].map((name) => ({
       "@type": "Offer",
-      itemOffered: { "@type": "Product", name },
+      name,
     })),
   },
 };

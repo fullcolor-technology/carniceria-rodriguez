@@ -10,8 +10,6 @@ export const SITE = {
         "Carnicería con 65 años de tradición en el Local 21 del Mercado Municipal de Tonalá, Jalisco. Carne de res y cerdo fresca: bistec, chuleta, molida, cocido y cortes al momento. Pedidos por WhatsApp.",
     shortDescription:
         "65 años de tradición en el Mercado Municipal de Tonalá. Carne de res y cerdo fresca, cortada al momento. Haz tu pedido por WhatsApp.",
-    // Tarjeta de vista previa (WhatsApp, Facebook, X): 1200x630, la proporción 1.91:1 que esperan.
-    // JPG y no WebP: WhatsApp no renderiza vistas previas en WebP.
     ogImage: "/og-image.jpg",
     ogImageType: "image/jpeg",
     ogImageWidth: 1200,
