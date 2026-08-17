@@ -7,7 +7,7 @@ import { ContactInfo } from "./ContactInfo";
 
 export const Contact = () => {
     return (
-        <div className="flex flex-col gap-10 max-w-7xl mx-auto px-4">
+        <div className="flex flex-col gap-10 max-w-7xl mx-auto px-5">
 
             <motion.div {...staggerContainer} className="flex flex-col gap-5 max-w-2xl">
                 <motion.span variants={staggerItem} className="inline-flex items-center gap-2.5 font-display text-xs lg:text-sm font-semibold tracking-[0.3em] uppercase text-[#E52329]">

@@ -22,11 +22,11 @@ export const AdsGrid = () => {
 
                     <div className="absolute inset-0 bg-linear-to-b from-[#1D3D72]/5 from-25% to-[#0F162D]/92" />
 
-                    <div className="relative p-6">
-                        <span className="inline-block bg-[#E52329] font-display font-semibold text-xs lg:text-sm uppercase px-2.5 py-1.5 rounded-md mb-3">
+                    <div className="relative p-5 space-y-2.5">
+                        <span className="inline-block bg-[#E52329] font-display font-semibold text-xs lg:text-sm uppercase px-5 py-1.5 rounded-md">
                             {ad.badge}
                         </span>
-                        <h3 className="font-display font-bold text-2xl uppercase mb-1.5">
+                        <h3 className="font-display font-bold text-xl lg:text-2xl uppercase">
                             {ad.title}
                         </h3>
                         <p className="text-sm lg:text-base text-white">

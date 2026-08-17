@@ -25,7 +25,7 @@ export const Productsgrid = () => {
                         />
                     </div>
 
-                    <div className="space-y-4 p-4">
+                    <div className="space-y-5 p-5">
                         <h3 className="font-display font-semibold text-lg lg:text-xl uppercase text-[#1D3D72]">
                             {product.title}
                         </h3>
@@ -36,7 +36,7 @@ export const Productsgrid = () => {
                             className="inline-flex items-center gap-2 font-display font-semibold uppercase text-xs lg:text-sm text-[#E52329] hover:text-[#CF1C22] transition-colors duration-300"
                         >
                             {product.cta}
-                            <HiOutlineArrowLongRight className="w-4 h-4 lg:w-5 lg:h-5 transition-transform duration-300 group-hover:translate-x-1" />
+                            <HiOutlineArrowLongRight className="w-3.5 h-3.5 lg:w-4.5 lg:h-4.5 transition-transform duration-300 group-hover:translate-x-1" />
                         </Link>
                     </div>
                 </motion.article>

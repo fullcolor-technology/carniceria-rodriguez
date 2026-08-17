@@ -30,9 +30,9 @@ export const ContactForm = () => {
     }
 
     return (
-        <motion.div {...slideInLeftInView} className="flex flex-col gap-5 bg-white rounded-lg shadow-lg px-4 py-8 border border-[#1D3D72]/25 w-full md:w-1/2">
+        <motion.div {...slideInLeftInView} className="flex flex-col gap-5 bg-white rounded-lg shadow-lg px-5 py-10 border border-[#1D3D72]/25 w-full md:w-1/2">
 
-            <div className="flex flex-col gap-1">
+            <div className="flex flex-col gap-2.5">
                 <h3 className="text-[#1D3D72] font-semibold font-display uppercase text-xl lg:text-2xl">Arma tu pedido</h3>
                 <p className="text-sm lg:text-base text-[#1D3D72]/75">
                     Llena los campos y al enviar abriremos WhatsApp con tu mensaje listo.
@@ -59,7 +59,7 @@ export const ContactForm = () => {
                 </div>
 
 
-                <button className={`${primaryButton} flex w-full items-center justify-center gap-2`}>
+                <button className={`${primaryButton} flex w-full items-center justify-center gap-2.5`}>
                     <FaWhatsapp className="w-3.5 h-3.5 lg:w-4.5 lg:h-4.5" />
                     Enviar pedido por WhatsApp
                 </button>

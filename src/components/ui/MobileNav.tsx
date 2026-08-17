@@ -30,15 +30,15 @@ export const MobileNav = ({ menuVisible, activeSection, toggleMenu }: MobileNavP
             <div className="absolute inset-x-0 top-0 h-px bg-linear-to-r from-transparent via-[#E52329] to-transparent" />
 
             <div
-                className={`absolute inset-0 origin-top overflow-y-auto flex flex-col py-6 px-4 transition-transform duration-300 ease-out ${menuVisible ? "translate-y-0" : "-translate-y-full"
+                className={`absolute inset-0 origin-top overflow-y-auto flex flex-col py-5 px-5 transition-transform duration-300 ease-out ${menuVisible ? "translate-y-0" : "-translate-y-full"
                     }`}
             >
-                <span className="inline-flex items-center gap-3 font-display text-xs font-semibold tracking-[0.3em] uppercase text-white">
+                <span className="inline-flex items-center gap-2.5 font-display text-xs font-semibold tracking-[0.3em] uppercase text-white">
                     <span className="w-7.5 h-0.5 bg-white" />
                     Menú
                 </span>
 
-                <nav aria-label="Menú móvil" className="mt-6">
+                <nav aria-label="Menú móvil" className="mt-5">
                     <ul role="list" className="flex flex-col">
                         {NAV_LINKS.map((link, i) => {
                             const isActive = link.href === `#${activeSection}`
@@ -50,7 +50,7 @@ export const MobileNav = ({ menuVisible, activeSection, toggleMenu }: MobileNavP
                                         onClick={toggleMenu}
                                         aria-current={isActive ? "page" : undefined}
                                         style={{ transitionDelay: menuVisible ? `${120 + i * 60}ms` : "0ms" }}
-                                        className={`group relative flex items-baseline justify-between border-b py-4 pl-4 transition-all duration-300 ${menuVisible ? "opacity-100 translate-x-0" : "opacity-0 translate-x-4"
+                                        className={`group relative flex items-baseline justify-between border-b py-5 pl-5 transition-all duration-300 ${menuVisible ? "opacity-100 translate-x-0" : "opacity-0 translate-x-4"
                                             } ${isActive ? "border-[#E52329]/50" : "border-white/25"}`}
                                     >
                                         <span
@@ -58,16 +58,16 @@ export const MobileNav = ({ menuVisible, activeSection, toggleMenu }: MobileNavP
                                                 }`}
                                         />
 
-                                        <span className="flex items-baseline gap-4">
-                                            <span className={`font-display text-[10px] font-semibold tracking-widest transition-all duration-300 ${isActive ? "text-[#E52329]" : "text-white group-hover:text-[#E52329]"}`}>
+                                        <span className="flex items-baseline gap-5">
+                                            <span className={`font-display text-xs font-medium tracking-[0.3em] transition-all duration-300 ${isActive ? "text-[#E52329]" : "text-white group-hover:text-[#E52329]"}`}>
                                                 0{i + 1}
                                             </span>
-                                            <span className={`font-display text-xl font-medium tracking-tight transition-colors duration-300 group-hover:text-[#E52329] ${isActive ? "text-[#E52329]" : "text-white"
+                                            <span className={`font-display text-xl font-medium uppercase tracking-widest transition-colors duration-300 group-hover:text-[#E52329] ${isActive ? "text-[#E52329]" : "text-white"
                                                 }`}>
                                                 {link.label}
                                             </span>
                                         </span>
-                                        <HiOutlineArrowLongRight className={`w-4 h-4 stroke-2 text-[#E52329] transition-all duration-300 group-hover:opacity-100 group-hover:translate-x-0 ${isActive ? "opacity-100 translate-x-0" : "opacity-0 -translate-x-2"
+                                        <HiOutlineArrowLongRight className={`w-3.5 h-3.5 stroke-2 text-[#E52329] transition-all duration-300 group-hover:opacity-100 group-hover:translate-x-0 ${isActive ? "opacity-100 translate-x-0" : "opacity-0 -translate-x-2"
                                             }`} />
                                     </Link>
                                 </li>
@@ -76,7 +76,7 @@ export const MobileNav = ({ menuVisible, activeSection, toggleMenu }: MobileNavP
                     </ul>
                 </nav>
 
-                <div className="mt-auto flex flex-col gap-5 pt-6 border-t border-white/25">
+                <div className="mt-auto flex flex-col gap-5 pt-5 border-t border-white/25">
                     {status && (
                         <p className="flex items-center gap-2.5">
                             <span className="relative flex h-2.5 w-2.5 shrink-0">
@@ -97,9 +97,9 @@ export const MobileNav = ({ menuVisible, activeSection, toggleMenu }: MobileNavP
                     <Link
                         href="#contacto"
                         onClick={toggleMenu}
-                        className={`${primaryButton} flex w-full items-center justify-center gap-2`}
+                        className={`${primaryButton} flex w-full items-center justify-center gap-2.5`}
                     >
-                        <FaWhatsapp className="h-4 w-4" />
+                        <FaWhatsapp className="w-3.5 h-3.5" />
                         Pedir Ahora
                     </Link>
 

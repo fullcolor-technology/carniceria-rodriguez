@@ -6,10 +6,10 @@ import { slideInLeftInView, slideInRightInView } from "@/utils/motion";
 
 export const AboutUs = () => {
     return (
-        <div className="flex flex-col lg:flex-row justify-between items-center gap-10 max-w-7xl mx-auto px-4">
+        <div className="flex flex-col lg:flex-row justify-between items-center gap-10 max-w-7xl mx-auto px-5">
 
             <motion.div {...slideInLeftInView} className="w-full max-w-auto mx-auto shrink-0 lg:w-1/2">
-                <div className="relative p-4">
+                <div className="relative p-5">
                     <div className="relative aspect-4/3 overflow-hidden rounded-lg border-4 border-[#1D3D72]/25 shadow-lg">
                         <Image
                             src="/media/14.webp"
@@ -20,7 +20,7 @@ export const AboutUs = () => {
                         />
                     </div>
 
-                    <div className="absolute left-0 bottom-0 p-6 flex flex-col items-center text-center justify-center rounded-full bg-[#1D3D72] border-4 border-[#D4A437] text-white font-display leading-none shadow-lg">
+                    <div className="absolute left-0 bottom-0 p-5 flex flex-col items-center text-center justify-center rounded-full bg-[#1D3D72] border-4 border-[#D4A437] text-white font-display leading-none shadow-lg">
                         <b className="block text-lg lg:text-xl text-[#D4A437] font-bold ">65</b>
                         <span className="block mt-1 text-[0.50rem] lg:text-[0.60rem] tracking-[0.14em] uppercase">
                             Años de<br />tradición

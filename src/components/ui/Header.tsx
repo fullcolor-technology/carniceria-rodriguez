@@ -15,10 +15,10 @@ export const Header = () => {
     return (
         <header className="fixed top-0 inset-x-0 z-50 font-display border-b-3 border-[#E52329] bg-white transition-all duration-300">
 
-            <div className="relative max-w-7xl px-4 h-18 mx-auto flex justify-between items-center gap-4 transition-all duration-300">
+            <div className="relative max-w-7xl px-5 h-18 mx-auto flex justify-between items-center gap-4 transition-all duration-300">
 
                 <div className="flex items-center justify-start shrink-0">
-                    <div className="w-10 xl:w-12 shrink-0 transition-transform duration-300 hover:scale-[1.03]">
+                    <div className="w-11 xl:w-13 shrink-0 transition-transform duration-300 hover:scale-[1.03]">
                         <Link href="/" className="no-underline" aria-label="Ir al inicio">
                             <Logo />
                         </Link>
@@ -27,7 +27,7 @@ export const Header = () => {
 
                 <div className="hidden lg:flex grow justify-center">
                     <nav aria-label="Navegación principal">
-                        <ul role="list" className="flex items-center gap-8">
+                        <ul role="list" className="flex items-center gap-10">
                             {NAV_LINKS.map((link) => {
                                 const isActive = link.href === `#${activeSection}`
 
@@ -36,7 +36,7 @@ export const Header = () => {
                                         <Link
                                             href={link.href}
                                             aria-current={isActive ? "page" : undefined}
-                                            className={`group relative text-sm 2xl:text-base font-medium uppercase tracking-wider transition-colors duration-300 ${isActive ? "text-[#1D3D72]" : "text-[#005292]"
+                                            className={`group relative text-sm xl:text-base font-medium uppercase tracking-wider transition-colors duration-300 ${isActive ? "text-[#1D3D72]" : "text-[#005292]"
                                                 }`}
                                         >
                                             {link.label}
@@ -52,13 +52,13 @@ export const Header = () => {
                     </nav>
                 </div>
 
-                <div className="flex items-center justify-end gap-1 shrink-0">
-                    <div className="hidden lg:flex items-center gap-1">
+                <div className="flex items-center justify-end shrink-0">
+                    <div className="hidden lg:flex">
                         <Link
                             href="#contacto"
-                            className={`${primaryButton} flex items-center gap-2`}
+                            className={`${primaryButton} text-xs! xl:text-sm! flex items-center gap-2.5`}
                         >
-                            <FaWhatsapp className="w-3.5 h-3.5 2xl:w-4.5 2xl:h-4.5" />
+                            <FaWhatsapp className="w-3.5 h-3.5 xl:w-4.5 xl:h-4.5" />
                             Pedir Ahora
                         </Link>
                     </div>

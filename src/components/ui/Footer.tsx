@@ -15,14 +15,14 @@ export const Footer = () => {
             {/* resplandor dorado */}
             <div className="absolute -bottom-44 -right-44 -z-10 w-130 h-130 bg-[radial-gradient(circle,rgba(212,164,55,0.22),transparent_68%)]" />
 
-            <div className="relative max-w-7xl mx-auto px-4">
-                <div className="flex flex-col gap-6 py-10 text-center sm:flex-row sm:items-center sm:justify-between sm:text-left">
-                    <div className="flex flex-col gap-2">
-                        <span className="inline-flex items-center justify-center gap-3 font-display text-xs lg:text-sm font-semibold uppercase tracking-[0.3em] text-[#E52329] sm:justify-start">
+            <div className="relative max-w-7xl mx-auto px-5">
+                <div className="flex flex-col gap-5 py-10 text-center sm:flex-row sm:items-center sm:justify-between sm:text-left">
+                    <div className="flex flex-col gap-2.5">
+                        <span className="inline-flex items-center justify-center gap-2.5 font-display text-xs lg:text-sm font-semibold uppercase tracking-[0.3em] text-[#E52329] sm:justify-start">
                             <span className="h-0.5 w-7.5 bg-[#E52329]" />
                             Haz tu pedido
                         </span>
-                        <p className="font-display text-2xl lg:text-3xl leading-[1.25] font-extrabold uppercase text-white">
+                        <p className="font-display text-2xl lg:text-3xl leading-[1.2] font-extrabold uppercase text-white">
                             ¿Listo para tu carne asada?
                         </p>
                     </div>
@@ -32,34 +32,34 @@ export const Footer = () => {
                             href={whatsapp.href!}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className={`${primaryButton} inline-flex items-center justify-center gap-2 self-center sm:self-auto`}
+                            className={`${primaryButton} inline-flex items-center justify-center gap-2.5 self-center sm:self-auto`}
                         >
-                            <FaWhatsapp className="h-4 w-4" />
+                            <FaWhatsapp className="w-3.5 h-3.5 lg:w-4.5 lg:h-4.5" />
                             Pedir por WhatsApp
                         </Link>
                     )}
                 </div>
 
                 <div className="flex flex-col lg:flex-row gap-10 border-t border-white/25 py-10">
-                    <div className="flex flex-col gap-5 items-center lg:items-start w-full">
+                    <div className="flex flex-col gap-5 items-center lg:items-start w-full lg:w-[40%]">
                         <div className="w-20 lg:w-22 shrink-0 transition-transform duration-300 hover:-translate-y-0.5">
                             <Link href="/" className="no-underline" aria-label="Ir al inicio">
                                 <Logo />
                             </Link>
                         </div>
 
-                        <p className="max-w-xs text-sm lg:text-base leading-relaxed text-white/80 text-center lg:text-left">
+                        <p className="max-w-xs text-sm lg:text-base leading-relaxed text-white/75 text-center lg:text-left">
                             Carne de res y cerdo de la mejor calidad, cortada al momento. 65 años de tradición en el Mercado Municipal de Tonalá, Jalisco.
                         </p>
                     </div>
 
-                    <div className="flex flex-col sm:flex-row gap-10 w-full">
+                    <div className="flex flex-col sm:flex-row gap-10 w-full lg:w-[60%]">
                         <nav aria-label="Navegación del pie de página" className="flex flex-col gap-5 items-center lg:items-start w-full">
-                            <span className="inline-flex items-center gap-3 font-display text-sm lg:text-base font-semibold uppercase tracking-[0.3em] text-white">
+                            <span className="inline-flex items-center gap-2.5 font-display text-sm lg:text-base font-semibold uppercase tracking-[0.3em] text-white">
                                 <span className="h-0.5 w-6 bg-white" />
                                 Secciones
                             </span>
-                            <ul role="list" className="flex flex-col gap-3 items-center lg:items-start">
+                            <ul role="list" className="flex flex-col gap-2.5 items-center lg:items-start">
                                 {NAV_LINKS.map((link) => (
                                     <li key={link.href}>
                                         <Link
@@ -75,16 +75,16 @@ export const Footer = () => {
                         </nav>
 
                         <div className="flex flex-col gap-5 items-center lg:items-start w-full">
-                            <span className="inline-flex items-center gap-3 font-display text-sm lg:text-base font-semibold uppercase tracking-[0.3em] text-white">
+                            <span className="inline-flex items-center gap-2.5 font-display text-sm lg:text-base font-semibold uppercase tracking-[0.3em] text-white">
                                 <span className="h-0.5 w-6 bg-white" />
                                 Contacto
                             </span>
-                            <ul role="list" className="flex flex-col gap-4 items-center lg:items-start w-full max-w-xs lg:max-w-none">
+                            <ul role="list" className="flex flex-col gap-2.5 items-center lg:items-start w-full max-w-xs lg:max-w-none">
                                 {CONTACT_LINKS.map((contact) => {
                                     const content = (
-                                        <div className="flex items-center gap-3">
-                                            <span className="grid place-items-center rounded-md bg-white/10 p-2 text-white transition-colors duration-300 group-hover:bg-[#E52329]">
-                                                <contact.icon className="h-4 w-4 shrink-0" />
+                                        <div className="flex items-center gap-5">
+                                            <span className="grid place-items-center rounded-md bg-white/10 p-2.5 text-white transition-colors duration-300 group-hover:bg-[#E52329]">
+                                                <contact.icon className="w-3.5 h-3.5 lg:w-4.5 lg:h-4.5 shrink-0" />
                                             </span>
                                             <span className="flex flex-col">
                                                 <span className="font-display text-[10px] lg:text-xs uppercase tracking-[0.2em] text-white/60">
@@ -104,12 +104,12 @@ export const Footer = () => {
                                                     href={contact.href}
                                                     target={contact.external ? "_blank" : undefined}
                                                     rel={contact.external ? "noopener noreferrer" : undefined}
-                                                    className="group flex items-start gap-3 transition-transform duration-300 hover:translate-x-1"
+                                                    className="group flex transition-transform duration-300 hover:translate-x-1"
                                                 >
                                                     {content}
                                                 </Link>
                                             ) : (
-                                                <span className="group flex items-start gap-3">{content}</span>
+                                                <span className="group gap-2.5">{content}</span>
                                             )}
                                         </li>
                                     )
@@ -120,7 +120,7 @@ export const Footer = () => {
 
                 </div>
 
-                <div className="flex flex-col gap-4 border-t border-white/25 py-6 items-center sm:flex-row sm:justify-between">
+                <div className="flex flex-col gap-5 border-t border-white/25 py-5 items-center sm:flex-row sm:justify-between">
                     <p className="text-xs lg:text-sm text-white/75 text-center sm:text-left">
                         © {year} Carnicería Rodríguez. Todos los derechos reservados
                     </p>
@@ -128,8 +128,6 @@ export const Footer = () => {
                     <p className="block text-xs lg:text-sm text-white/75">
                         Carnicería · Res y Cerdo · Tonalá, Jalisco
                     </p>
-
-
                 </div>
             </div>
         </footer>
