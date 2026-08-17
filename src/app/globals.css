@@ -2,6 +2,8 @@
 
 @custom-variant smallMedium (@media (min-width: 400px));
 
+@custom-variant hover (&:hover);
+
 html,
 body {
   overflow-x: clip;

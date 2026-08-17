@@ -86,6 +86,7 @@ export const Hero = ({ }) => {
                                         alt={s.alt}
                                         fill
                                         priority={i === 0}
+                                        loading="eager"
                                         sizes="(max-width: 1024px) 100vw, 50vw"
                                         className="object-cover"
                                     />
