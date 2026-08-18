@@ -102,7 +102,7 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="es-MX" className={`${oswald.variable} ${inter.variable} text-[#1D3D72]`}>
+    <html lang="es-MX" data-scroll-behavior="smooth" className={`${oswald.variable} ${inter.variable} text-[#1D3D72]`}>
       <body className="min-h-full flex flex-col font-sans overflow-x-hidden">
         <StructuredData />
         <Header />

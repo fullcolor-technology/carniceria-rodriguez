@@ -63,7 +63,7 @@ export const Footer = () => {
                                 {NAV_LINKS.map((link) => (
                                     <li key={link.href}>
                                         <Link
-                                            href={link.href}
+                                            href={`/${link.href}`}
                                             className="group relative inline-flex text-sm lg:text-base font-medium tracking-wide text-white/80 transition-colors duration-300 hover:text-white"
                                         >
                                             {link.label}

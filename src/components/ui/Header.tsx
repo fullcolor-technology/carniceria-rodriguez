@@ -1,6 +1,7 @@
 "use client"
 
 import Link from "next/link"
+import { usePathname } from "next/navigation"
 import { HamburgerButton } from "./HamburgerButton"
 import { MobileNav } from "./MobileNav"
 import { useHeader } from "@/hooks/useHeader"
@@ -11,6 +12,9 @@ import { Logo } from "./Logo"
 
 export const Header = () => {
     const { menuVisible, activeSection, hamburgerRef, actions } = useHeader()
+    const pathname = usePathname()
+    const isHome = pathname === "/"
+    const sectionHref = (hash: string) => (isHome ? hash : `/${hash}`)
 
     return (
         <header className="fixed top-0 inset-x-0 z-50 font-display border-b-3 border-[#E52329] bg-white transition-all duration-300">
@@ -34,7 +38,7 @@ export const Header = () => {
                                 return (
                                     <li key={link.href}>
                                         <Link
-                                            href={link.href}
+                                            href={sectionHref(link.href)}
                                             aria-current={isActive ? "page" : undefined}
                                             className={`group relative text-sm xl:text-base font-medium uppercase tracking-wider transition-colors duration-300 ${isActive ? "text-[#1D3D72]" : "text-[#005292]"
                                                 }`}
@@ -55,7 +59,7 @@ export const Header = () => {
                 <div className="flex items-center justify-end shrink-0">
                     <div className="hidden lg:flex">
                         <Link
-                            href="#contacto"
+                            href={sectionHref("#contacto")}
                             className={`${primaryButton} text-xs! xl:text-sm! flex items-center gap-2.5`}
                         >
                             <FaWhatsapp className="w-3.5 h-3.5 xl:w-4.5 xl:h-4.5" />
@@ -77,6 +81,7 @@ export const Header = () => {
                 menuVisible={menuVisible}
                 activeSection={activeSection}
                 toggleMenu={actions.toggleMenu}
+                sectionHref={sectionHref}
             />
         </header>
     )

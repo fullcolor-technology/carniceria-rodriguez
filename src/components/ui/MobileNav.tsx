@@ -11,9 +11,10 @@ type MobileNavProps = {
     menuVisible: boolean
     activeSection: string
     toggleMenu: () => void
+    sectionHref: (hash: string) => string
 }
 
-export const MobileNav = ({ menuVisible, activeSection, toggleMenu }: MobileNavProps) => {
+export const MobileNav = ({ menuVisible, activeSection, toggleMenu, sectionHref }: MobileNavProps) => {
     const status = useBusinessStatus()
 
     return (
@@ -46,7 +47,7 @@ export const MobileNav = ({ menuVisible, activeSection, toggleMenu }: MobileNavP
                             return (
                                 <li key={link.href}>
                                     <Link
-                                        href={link.href}
+                                        href={sectionHref(link.href)}
                                         onClick={toggleMenu}
                                         aria-current={isActive ? "page" : undefined}
                                         style={{ transitionDelay: menuVisible ? `${120 + i * 60}ms` : "0ms" }}
@@ -95,7 +96,7 @@ export const MobileNav = ({ menuVisible, activeSection, toggleMenu }: MobileNavP
                     )}
 
                     <Link
-                        href="#contacto"
+                        href={sectionHref("#contacto")}
                         onClick={toggleMenu}
                         className={`${primaryButton} flex w-full items-center justify-center gap-2.5`}
                     >
