@@ -54,7 +54,7 @@ export const ContactForm = () => {
 
                 <div className="form-group">
                     <label htmlFor="details" className={label}>Detalles de tu Pedido </label>
-                    <textarea id="details" autoComplete="off" {...register("details")} placeholder="Ej. 3 kg de bistec de res delgado y 2 kg de molida para el sábado" className={`${input} h-25`} />
+                    <textarea id="details" rows={4} autoComplete="off" {...register("details")} placeholder="Ej. 3 kg de bistec de res delgado y 2 kg de molida para el sábado" className={`${input} resize-none`} />
                     {errors.details && <p className="text-[#E52329]/75 font-medium text-xs lg:text-sm mt-1">*{errors.details.message}</p>}
                 </div>
 
