@@ -31,7 +31,7 @@ export const MobileNav = ({ menuVisible, activeSection, toggleMenu, sectionHref 
             <div className="absolute inset-x-0 top-0 h-px bg-linear-to-r from-transparent via-[#E52329] to-transparent" />
 
             <div
-                className={`absolute inset-0 origin-top overflow-y-auto flex flex-col py-5 px-5 transition-transform duration-300 ease-out ${menuVisible ? "translate-y-0" : "-translate-y-full"
+                className={`absolute inset-0 origin-top overflow-y-auto overflow-x-hidden overscroll-contain flex flex-col py-5 px-5 transition-transform duration-300 ease-out ${menuVisible ? "translate-y-0" : "-translate-y-full"
                     }`}
             >
                 <span className="inline-flex items-center gap-2.5 font-display text-xs font-semibold tracking-[0.3em] uppercase text-white">
