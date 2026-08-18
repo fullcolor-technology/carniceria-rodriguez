@@ -189,7 +189,7 @@ export const CONTACT_LINKS = [
         href: null,
         icon: HiOutlineLocationMarker,
         label: "Ubicación",
-        value: "Hidalgo No.20 Local 21 Int. Mdo. Mpal Plaza Principal Tonalá, Jalisco",
+        value: "Hidalgo No. 20, Local 21, Interior Mercado Municipal, Plaza Principal, Tonalá, Jalisco",
     },
     {
         href: null,
