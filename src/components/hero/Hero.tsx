@@ -7,6 +7,7 @@ import { primaryButton, secondaryButton } from "@/utils/styles/button";
 import { motion } from "framer-motion"
 import { staggerContainerOnLoad, staggerItem } from "@/utils/motion";
 import Image from "next/image";
+import { isSeason } from "@/utils/season";
 
 export const Hero = ({ }) => {
 
@@ -38,7 +39,7 @@ export const Hero = ({ }) => {
             {/* resplandor dorado */}
             <div className="absolute -bottom-44 -right-44 -z-10 w-130 h-130 bg-[radial-gradient(circle,rgba(212,164,55,0.22),transparent_68%)]" />
 
-            <motion.div {...staggerContainerOnLoad} className="relative max-w-7xl mx-auto px-5 pt-26 pb-10 lg:pt-16 lg:pb-0 flex flex-col lg:flex-row lg:items-center justify-between gap-10 lg:gap-16 w-full ">
+            <motion.div {...staggerContainerOnLoad} className={`relative max-w-7xl mx-auto px-5 ${isSeason("christmas") ? "pt-38 lg:pt-28" : "pt-26 lg:pt-16"} pb-10 lg:pb-0 flex flex-col lg:flex-row lg:items-center justify-between gap-10 lg:gap-16 w-full `}>
 
                 <div className="flex flex-col gap-5 items-start justify-center">
                     <motion.h1 id="inicio-title" variants={staggerItem} className="max-w-3xl font-extrabold text-5xl sm:text-6xl lg:text-7xl leading-[1.15] text-white font-display uppercase">

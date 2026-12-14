@@ -3,6 +3,8 @@ import { FaWhatsapp } from "react-icons/fa6"
 import { NAV_LINKS, CONTACT_LINKS } from "@/utils/constants"
 import { Logo } from "./Logo"
 import { primaryButton } from "@/utils/styles/button"
+import { isSeason } from "@/utils/season"
+import { ChristmasLights } from "../season/ChristmasLights"
 
 const whatsapp = CONTACT_LINKS.find((c) => c.label === "WhatsApp")
 
@@ -15,8 +17,12 @@ export const Footer = () => {
             {/* resplandor dorado */}
             <div className="absolute -bottom-44 -right-44 -z-10 w-130 h-130 bg-[radial-gradient(circle,rgba(212,164,55,0.22),transparent_68%)]" />
 
+            {isSeason("christmas") && (
+                <ChristmasLights className="absolute inset-x-0 top-0" wireClassName="text-white/40" />
+            )}
+
             <div className="relative max-w-7xl mx-auto px-5">
-                <div className="flex flex-col gap-5 py-10 text-center sm:flex-row sm:items-center sm:justify-between sm:text-left">
+                <div className={`flex flex-col gap-5 pb-10 ${isSeason("christmas") ? "pt-14" : "pt-10"} text-center sm:flex-row sm:items-center sm:justify-between sm:text-left`}>
                     <div className="flex flex-col gap-2.5">
                         <span className="inline-flex items-center justify-center gap-2.5 font-display text-xs lg:text-sm font-semibold uppercase tracking-[0.3em] text-[#E52329] sm:justify-start">
                             <span className="h-0.5 w-7.5 bg-[#E52329]" />

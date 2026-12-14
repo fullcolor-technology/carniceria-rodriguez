@@ -5,6 +5,7 @@ import "./globals.css";
 import { Metadata, Viewport } from "next";
 import { SITE } from "@/utils/constants";
 import { StructuredData } from "@/components/seo/StructuredData";
+import { SEASON } from "@/utils/season";
 
 const oswald = Oswald({
   subsets: ["latin"],
@@ -102,7 +103,7 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="es-MX" className={`${oswald.variable} ${inter.variable} text-[#1D3D72]`}>
+    <html lang="es-MX" data-season={SEASON.active ?? undefined} className={`${oswald.variable} ${inter.variable} text-[#1D3D72]`}>
       <body className="min-h-full flex flex-col font-sans overflow-x-hidden">
         <StructuredData />
         <Header />

@@ -19,6 +19,14 @@ html {
   --font-display: var(--font-oswald), ui-sans-serif, system-ui, sans-serif;
 }
 
+
+
+/* Temporada: parpadeo de las luces navideñas */
+@keyframes twinkle {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.35; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;

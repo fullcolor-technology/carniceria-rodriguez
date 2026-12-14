@@ -6,6 +6,7 @@ import { HiOutlineArrowLongRight } from "react-icons/hi2";
 import { primaryButton } from "@/utils/styles/button"
 import { NAV_LINKS } from "@/utils/constants";
 import { useBusinessStatus } from "@/hooks/useBusinessStatus";
+import { isSeason } from "@/utils/season";
 
 type MobileNavProps = {
     menuVisible: boolean
@@ -21,7 +22,7 @@ export const MobileNav = ({ menuVisible, activeSection, toggleMenu, sectionHref 
         <div
             inert={!menuVisible}
             aria-hidden={!menuVisible}
-            className={`lg:hidden fixed inset-x-0 top-18 bottom-0 z-40 transition-opacity duration-300 ${menuVisible ? "opacity-100" : "opacity-0 pointer-events-none"
+            className={`lg:hidden fixed inset-x-0 ${isSeason("christmas") ? "top-26" : "top-18"} bottom-0 z-40 transition-opacity duration-300 ${menuVisible ? "opacity-100" : "opacity-0 pointer-events-none"
                 }`}
         >
             <div className="absolute inset-0 bg-[#1D3D72] backdrop-blur-md" />

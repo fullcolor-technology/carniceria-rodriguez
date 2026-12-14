@@ -58,7 +58,6 @@ export const ContactForm = () => {
                     {errors.details && <p className="text-[#E52329]/75 font-medium text-xs lg:text-sm mt-1">*{errors.details.message}</p>}
                 </div>
 
-
                 <button className={`${primaryButton} flex w-full items-center justify-center gap-2.5`}>
                     <FaWhatsapp className="w-3.5 h-3.5 lg:w-4.5 lg:h-4.5" />
                     Enviar pedido por WhatsApp

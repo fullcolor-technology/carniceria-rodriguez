@@ -9,6 +9,9 @@ import { FaWhatsapp } from "react-icons/fa6";
 import { primaryButton } from "@/utils/styles/button"
 import { NAV_LINKS } from "@/utils/constants"
 import { Logo } from "./Logo"
+import { isSeason } from "@/utils/season"
+import { ChristmasLights } from "../season/ChristmasLights"
+import { ChristmasBar } from "../season/ChristmasBar"
 
 export const Header = () => {
     const { menuVisible, activeSection, hamburgerRef, actions } = useHeader()
@@ -18,6 +21,14 @@ export const Header = () => {
 
     return (
         <header className="fixed top-0 inset-x-0 z-50 font-display border-b-3 border-[#E52329] bg-white transition-all duration-300">
+
+            {isSeason("christmas") && <ChristmasBar href={sectionHref("#contacto")} />}
+
+            {isSeason("christmas") && (
+                <ChristmasLights
+                    className={`absolute inset-x-0 top-full transition-opacity duration-300 ${menuVisible ? "opacity-0" : "opacity-100"}`}
+                />
+            )}
 
             <div className="relative max-w-7xl px-5 h-18 mx-auto flex justify-between items-center gap-4 transition-all duration-300">
 
