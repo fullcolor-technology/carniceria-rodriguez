@@ -9,7 +9,7 @@ export const ChristmasBar = ({ href }: ChristmasBarProps) => {
     return (
         <div className="h-8 bg-[#E52329] text-white">
             <div className="max-w-7xl h-full mx-auto px-5 flex items-center justify-center gap-2.5 font-display text-[11px] sm:text-xs uppercase tracking-[0.14em]">
-                <HiSparkles aria-hidden className="w-3.5 h-3.5 shrink-0 text-[#D4A437]" />
+                <HiSparkles aria-hidden className="w-3.5 h-3.5 lg:w-4.5 lg:h-4.5 shrink-0 text-[#D4A437]" />
 
                 <p className="truncate">
                     ¡Felices fiestas!
@@ -20,7 +20,7 @@ export const ChristmasBar = ({ href }: ChristmasBarProps) => {
                     Pedir aquí
                 </Link>
 
-                <HiSparkles aria-hidden className="w-3.5 h-3.5 shrink-0 text-[#D4A437]" />
+                <HiSparkles aria-hidden className="w-3.5 h-3.5 lg:w-4.5 lg:h-4.5 shrink-0 text-[#D4A437]" />
             </div>
         </div>
     )
